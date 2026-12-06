@@ -1,0 +1,812 @@
+{
+  "users": [
+    {
+      "_id": "58b212c3c5473986a2027cb0",
+      "name": "Ayesha Khan",
+      "email": "ayesha.khan@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "customer",
+      "phone": "+92 300 4128890",
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "address": "House 24-B, Khayaban-e-Ittehad, DHA Phase 6",
+      "walletBalance": 15000,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-11-26T19:11:23.873Z",
+      "updatedAt": "2026-12-06T19:29:29.308Z"
+    },
+    {
+      "_id": "32f2afaf97e52bed1cacade2",
+      "name": "Zainab Raza",
+      "email": "zainab.raza@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "customer",
+      "phone": "+92 321 9821145",
+      "city": "Lahore",
+      "area": "Gulberg III",
+      "address": "Apartment 8, Liberty Towers, Gulberg III",
+      "walletBalance": 7500,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-11-29T07:11:23.873Z",
+      "updatedAt": "2026-12-06T07:11:23.873Z"
+    },
+    {
+      "_id": "bbdfde73e2078d47689c3fbb",
+      "name": "Usman Ali",
+      "email": "usman.ali@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "provider",
+      "phone": "+92 333 2190441",
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "address": "Shop 4, Commercial Lane 2, DHA Phase 6",
+      "walletBalance": 9800,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-11-24T07:11:23.873Z",
+      "updatedAt": "2026-12-06T17:11:23.873Z"
+    },
+    {
+      "_id": "db3a88cf40a52031f2851d33",
+      "name": "Dr. Sana Tariq",
+      "email": "dr.sana@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "provider",
+      "phone": "+92 301 8845120",
+      "city": "Lahore",
+      "area": "Gulberg III",
+      "address": "Clinic 12, Main Boulevard, Gulberg III",
+      "walletBalance": 14000,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-11-25T03:11:23.873Z",
+      "updatedAt": "2026-12-06T13:11:23.873Z"
+    },
+    {
+      "_id": "cb127728ad09aecab97b7d24",
+      "name": "Bilal Siddiqui",
+      "email": "bilal.tutor@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "provider",
+      "phone": "+92 345 6120934",
+      "city": "Islamabad",
+      "area": "F-7 Markaz",
+      "address": "Suite 3, Jinnah Super, F-7 Markaz",
+      "walletBalance": 4500,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-11-27T15:11:23.873Z",
+      "updatedAt": "2026-12-06T09:11:23.873Z"
+    },
+    {
+      "_id": "604d6920a7c3f887d0b78bb2",
+      "name": "Hassan Mahmood",
+      "email": "hassan.fix@sahulat.pk",
+      "passwordHash": "$2b$10$lUfOMcavhgPLzOw7S6P5OuiJPKVFAU3.vNrOA5tuShE4Hz47FDXC.",
+      "role": "provider",
+      "phone": "+92 312 7734019",
+      "city": "Karachi",
+      "area": "Gulshan-e-Iqbal",
+      "address": "Block 13-D, Gulshan-e-Iqbal",
+      "walletBalance": 0,
+      "avatar": "",
+      "language": "en",
+      "createdAt": "2026-12-04T19:11:23.873Z",
+      "updatedAt": "2026-12-05T19:11:23.873Z"
+    },
+    {
+      "name": "Sumaira Rahim",
+      "email": "sumairarahim20@gmail.com",
+      "passwordHash": "$2b$10$O9Nsh9ZJnpEnfOxSJ9VHeOJ1EMQPY36jMuUk0RwaAsLo30U9fcTvi",
+      "role": "provider",
+      "phone": "00000000000",
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "address": "",
+      "walletBalance": 0,
+      "avatar": "",
+      "language": "en",
+      "_id": "3900fd18c7fd54273ff683c1",
+      "createdAt": "2026-12-06T19:30:38.717Z",
+      "updatedAt": "2026-12-06T19:30:38.717Z"
+    }
+  ],
+  "providerProfiles": [
+    {
+      "_id": "fb1a274fcfee5411ef50bdee",
+      "user": "bbdfde73e2078d47689c3fbb",
+      "businessName": "Karachi Cool & Power Care",
+      "bio": "PEC-certified HVAC & electrical specialist with 8 years of residential inverter AC and UPS diagnostics across DHA and Clifton.",
+      "experienceYears": 8,
+      "city": "Karachi",
+      "areas": [
+        "DHA Phase 6",
+        "Clifton Block 5",
+        "PECHS"
+      ],
+      "categories": [
+        "Home Services"
+      ],
+      "verificationStatus": "verified",
+      "documents": [
+        {
+          "_id": "989119f99c0b0a698a3080ab",
+          "url": "/api/uploads/sample-cnic-verified.png",
+          "originalName": "usman-cnic-verified.png",
+          "mimeType": "image/png",
+          "uploadedAt": "2026-11-24T17:11:23.873Z"
+        }
+      ],
+      "availability": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "slots": [
+          "09:00 - 11:00",
+          "11:30 - 13:30",
+          "14:30 - 16:30",
+          "17:00 - 19:00"
+        ],
+        "isAvailable": true
+      },
+      "ratingAverage": 4.9,
+      "reviewCount": 2,
+      "completedJobs": 18,
+      "createdAt": "2026-11-24T07:11:23.873Z",
+      "updatedAt": "2026-12-06T17:11:23.873Z"
+    },
+    {
+      "_id": "a5ce277608ee32f1c566c0c3",
+      "user": "db3a88cf40a52031f2851d33",
+      "businessName": "Shifa Home Physio & Care",
+      "bio": "Licensed Doctor of Physical Therapy (DPT) providing post-op mobility rehab, geriatric care, and home vitals checks in Lahore.",
+      "experienceYears": 6,
+      "city": "Lahore",
+      "areas": [
+        "Gulberg III",
+        "Model Town",
+        "DHA Phase 5 Lahore"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "verificationStatus": "verified",
+      "documents": [
+        {
+          "_id": "d10fcf6ec1c6fb88d2362070",
+          "url": "/api/uploads/sample-dpt-license.png",
+          "originalName": "sana-pmc-dpt-license.png",
+          "mimeType": "image/png",
+          "uploadedAt": "2026-11-25T08:11:23.873Z"
+        }
+      ],
+      "availability": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "slots": [
+          "09:00 - 11:00",
+          "11:30 - 13:30",
+          "14:30 - 16:30"
+        ],
+        "isAvailable": true
+      },
+      "ratingAverage": 4.8,
+      "reviewCount": 1,
+      "completedJobs": 12,
+      "createdAt": "2026-11-25T03:11:23.873Z",
+      "updatedAt": "2026-12-06T13:11:23.873Z"
+    },
+    {
+      "_id": "dbab76e01ebf0fdb38621592",
+      "user": "cb127728ad09aecab97b7d24",
+      "businessName": "Qalam O/A Level Academy",
+      "bio": "NUST graduate offering structured Mathematics, Physics, and Spoken English coaching plus document attestation errands in Islamabad.",
+      "experienceYears": 5,
+      "city": "Islamabad",
+      "areas": [
+        "F-7 Markaz",
+        "G-11 Markaz"
+      ],
+      "categories": [
+        "Tutoring",
+        "Bills & Errands"
+      ],
+      "verificationStatus": "verified",
+      "documents": [
+        {
+          "_id": "b6b72b17ff69c4cd842f475b",
+          "url": "/api/uploads/sample-degree-cert.png",
+          "originalName": "bilal-nust-transcript.png",
+          "mimeType": "image/png",
+          "uploadedAt": "2026-11-27T20:11:23.873Z"
+        }
+      ],
+      "availability": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "slots": [
+          "11:30 - 13:30",
+          "14:30 - 16:30",
+          "17:00 - 19:00"
+        ],
+        "isAvailable": true
+      },
+      "ratingAverage": 4.7,
+      "reviewCount": 1,
+      "completedJobs": 9,
+      "createdAt": "2026-11-27T15:11:23.873Z",
+      "updatedAt": "2026-12-06T09:11:23.873Z"
+    },
+    {
+      "_id": "7d4e54a7d45975ead042527a",
+      "user": "604d6920a7c3f887d0b78bb2",
+      "businessName": "Gulshan Rapid Plumbing & Solar",
+      "bio": "Experienced residential plumber and solar panel cleaning technician awaiting admin verification review.",
+      "experienceYears": 4,
+      "city": "Karachi",
+      "areas": [
+        "Gulshan-e-Iqbal",
+        "PECHS"
+      ],
+      "categories": [
+        "Home Services"
+      ],
+      "verificationStatus": "pending",
+      "documents": [
+        {
+          "_id": "39fa3c365b6f70ec12d46aca",
+          "url": "/api/uploads/sample-pending-cnic.png",
+          "originalName": "hassan-cnic-front.png",
+          "mimeType": "image/png",
+          "uploadedAt": "2026-12-05T03:11:23.873Z"
+        }
+      ],
+      "availability": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "slots": [
+          "09:00 - 11:00",
+          "11:30 - 13:30",
+          "14:30 - 16:30"
+        ],
+        "isAvailable": true
+      },
+      "ratingAverage": 0,
+      "reviewCount": 0,
+      "completedJobs": 0,
+      "createdAt": "2026-12-04T19:11:23.873Z",
+      "updatedAt": "2026-12-05T03:11:23.873Z"
+    },
+    {
+      "user": "3900fd18c7fd54273ff683c1",
+      "businessName": "plumber",
+      "bio": "",
+      "experienceYears": 2,
+      "city": "Karachi",
+      "areas": [
+        "DHA Phase 6"
+      ],
+      "categories": [
+        "Home Services"
+      ],
+      "verificationStatus": "pending",
+      "documents": [],
+      "availability": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "slots": [
+          "09:00 - 11:00",
+          "11:30 - 13:30",
+          "14:30 - 16:30",
+          "17:00 - 19:00"
+        ],
+        "isAvailable": true
+      },
+      "ratingAverage": 0,
+      "reviewCount": 0,
+      "completedJobs": 0,
+      "_id": "ae9b0eca159020b1e83b69fe",
+      "createdAt": "2026-12-06T19:30:38.718Z",
+      "updatedAt": "2026-12-06T19:30:38.718Z"
+    }
+  ],
+  "services": [
+    {
+      "title": "ac gass refill",
+      "category": "Home Services",
+      "description": "refill gass in ac",
+      "price": 2000,
+      "durationMinutes": 60,
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "provider": "3900fd18c7fd54273ff683c1",
+      "providerProfile": "ae9b0eca159020b1e83b69fe",
+      "ratingAverage": 0,
+      "reviewCount": 0,
+      "bookingsCount": 0,
+      "isActive": true,
+      "_id": "37d3d9b3cdcc9fbf0f8d1275",
+      "createdAt": "2026-12-06T19:32:17.633Z",
+      "updatedAt": "2026-12-06T19:32:17.633Z"
+    },
+    {
+      "_id": "01ae3f605281256a0a44689e",
+      "title": "Inverter AC Master Service & Gas Check",
+      "category": "Home Services",
+      "description": "Complete indoor/outdoor pressure wash, drain line flush, amperage draw audit, and R-32/R-410A refrigerant pressure check.",
+      "price": 2500,
+      "durationMinutes": 90,
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "providerProfile": "fb1a274fcfee5411ef50bdee",
+      "ratingAverage": 4.9,
+      "reviewCount": 2,
+      "bookingsCount": 14,
+      "isActive": true,
+      "createdAt": "2026-11-25T03:11:23.873Z",
+      "updatedAt": "2026-12-06T15:11:23.873Z"
+    },
+    {
+      "_id": "ce158bc6af34faaab03fd40f",
+      "title": "UPS, Inverter & Breaker Panel Diagnostics",
+      "category": "Home Services",
+      "description": "Safe load balancing, battery water/gravity test, changeover switch inspection, and earthing verification for Pakistani homes.",
+      "price": 1800,
+      "durationMinutes": 60,
+      "city": "Karachi",
+      "area": "Clifton Block 5",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "providerProfile": "fb1a274fcfee5411ef50bdee",
+      "ratingAverage": 4.8,
+      "reviewCount": 0,
+      "bookingsCount": 7,
+      "isActive": true,
+      "createdAt": "2026-11-25T23:11:23.873Z",
+      "updatedAt": "2026-12-06T07:11:23.873Z"
+    },
+    {
+      "_id": "3610a977c314f61de275ccf5",
+      "title": "Home Physiotherapy & Joint Mobility Session",
+      "category": "Health & Wellness",
+      "description": "One-on-one 60-minute DPT-supervised recovery session at home for back pain, knee rehab, or elderly mobility support.",
+      "price": 3500,
+      "durationMinutes": 60,
+      "city": "Lahore",
+      "area": "Gulberg III",
+      "provider": "db3a88cf40a52031f2851d33",
+      "providerProfile": "a5ce277608ee32f1c566c0c3",
+      "ratingAverage": 4.8,
+      "reviewCount": 1,
+      "bookingsCount": 11,
+      "isActive": true,
+      "createdAt": "2026-11-26T19:11:23.873Z",
+      "updatedAt": "2026-12-06T11:11:23.873Z"
+    },
+    {
+      "_id": "18ee0c60d26f2116ed51be85",
+      "title": "O/A Level Mathematics & Physics Home Tutor",
+      "category": "Tutoring",
+      "description": "Focused past-paper problem solving, concept reinforcement, and weekly progress reports for Cambridge O/A Level students.",
+      "price": 2200,
+      "durationMinutes": 90,
+      "city": "Islamabad",
+      "area": "F-7 Markaz",
+      "provider": "cb127728ad09aecab97b7d24",
+      "providerProfile": "dbab76e01ebf0fdb38621592",
+      "ratingAverage": 4.7,
+      "reviewCount": 1,
+      "bookingsCount": 9,
+      "isActive": true,
+      "createdAt": "2026-11-28T11:11:23.873Z",
+      "updatedAt": "2026-12-06T04:11:23.873Z"
+    },
+    {
+      "_id": "901f583791a052e3decab90e",
+      "title": "Utility Bills, NADRA & Document Queue Errands",
+      "category": "Bills & Errands",
+      "description": "Verified runner handles K-Electric/SNGPL/LESCO counter errands, courier drops, and bank draft submissions with photo proof.",
+      "price": 1200,
+      "durationMinutes": 120,
+      "city": "Islamabad",
+      "area": "G-11 Markaz",
+      "provider": "cb127728ad09aecab97b7d24",
+      "providerProfile": "dbab76e01ebf0fdb38621592",
+      "ratingAverage": 4.6,
+      "reviewCount": 0,
+      "bookingsCount": 5,
+      "isActive": true,
+      "createdAt": "2026-11-30T13:11:23.873Z",
+      "updatedAt": "2026-12-05T23:11:23.873Z"
+    },
+    {
+      "_id": "3c7612eecfea8af0c2d71865",
+      "title": "Kitchen Sink, Mixer & Water Motor Repair",
+      "category": "Home Services",
+      "description": "Leak sealing, pressure valve replacement, and donkey pump priming across Gulshan-e-Iqbal.",
+      "price": 1500,
+      "durationMinutes": 60,
+      "city": "Karachi",
+      "area": "Gulshan-e-Iqbal",
+      "provider": "604d6920a7c3f887d0b78bb2",
+      "providerProfile": "7d4e54a7d45975ead042527a",
+      "ratingAverage": 0,
+      "reviewCount": 0,
+      "bookingsCount": 1,
+      "isActive": true,
+      "createdAt": "2026-12-05T07:11:23.873Z",
+      "updatedAt": "2026-12-05T07:11:23.873Z"
+    }
+  ],
+  "bookings": [
+    {
+      "_id": "6ff3ad9f2dca366534fa2098",
+      "trackingNumber": "SH-2026-0001",
+      "customer": "58b212c3c5473986a2027cb0",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "providerProfile": "fb1a274fcfee5411ef50bdee",
+      "service": "01ae3f605281256a0a44689e",
+      "serviceTitle": "Inverter AC Master Service & Gas Check",
+      "category": "Home Services",
+      "amount": 2500,
+      "scheduledDate": "2026-12-03",
+      "timeSlot": "09:00 - 11:00",
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "address": "House 24-B, Khayaban-e-Ittehad, DHA Phase 6",
+      "notes": "2 split units in lounge and master bedroom.",
+      "status": "Completed",
+      "paymentStatus": "paid",
+      "statusHistory": [
+        {
+          "_id": "ddcfe307054d68cb1988495e",
+          "status": "Requested",
+          "note": "Booking created by customer.",
+          "updatedBy": "58b212c3c5473986a2027cb0",
+          "updatedByName": "Ayesha Khan",
+          "role": "customer",
+          "timestamp": "2026-12-03T15:11:23.873Z"
+        },
+        {
+          "_id": "272977d97768432e50529a5f",
+          "status": "Accepted",
+          "note": "Confirmed slot and tools ready.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-03T17:11:23.873Z"
+        },
+        {
+          "_id": "905e7be0cf5708019c5c520c",
+          "status": "On the way",
+          "note": "Departed from Commercial Lane 2.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-03T19:11:23.873Z"
+        },
+        {
+          "_id": "992dab2a71eb1627cee68550",
+          "status": "In Progress",
+          "note": "Indoor coil wash started.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-03T20:11:23.873Z"
+        },
+        {
+          "_id": "f70b35d3ab76cb9b726ec64b",
+          "status": "Completed",
+          "note": "Cooling pressure verified at 125 PSI.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-03T21:11:23.873Z"
+        }
+      ],
+      "hasReview": true,
+      "createdAt": "2026-12-03T15:11:23.873Z",
+      "updatedAt": "2026-12-03T21:11:23.873Z"
+    },
+    {
+      "_id": "f792d832b3a812f48b03527e",
+      "trackingNumber": "SH-2026-0002",
+      "customer": "32f2afaf97e52bed1cacade2",
+      "provider": "db3a88cf40a52031f2851d33",
+      "providerProfile": "a5ce277608ee32f1c566c0c3",
+      "service": "3610a977c314f61de275ccf5",
+      "serviceTitle": "Home Physiotherapy & Joint Mobility Session",
+      "category": "Health & Wellness",
+      "amount": 3500,
+      "scheduledDate": "2026-12-05",
+      "timeSlot": "11:30 - 13:30",
+      "city": "Lahore",
+      "area": "Gulberg III",
+      "address": "Apartment 8, Liberty Towers, Gulberg III",
+      "notes": "Post-ACL knee extension exercises.",
+      "status": "Completed",
+      "paymentStatus": "paid",
+      "statusHistory": [
+        {
+          "_id": "c0eab4340f0dbb575c7a40ca",
+          "status": "Requested",
+          "note": "Booking created by customer.",
+          "updatedBy": "32f2afaf97e52bed1cacade2",
+          "updatedByName": "Zainab Raza",
+          "role": "customer",
+          "timestamp": "2026-12-05T11:11:23.873Z"
+        },
+        {
+          "_id": "344fdf08bdcaebad033e8fad",
+          "status": "Accepted",
+          "note": "Confirmed for 11:30 slot.",
+          "updatedBy": "db3a88cf40a52031f2851d33",
+          "updatedByName": "Dr. Sana Tariq",
+          "role": "provider",
+          "timestamp": "2026-12-05T13:11:23.873Z"
+        },
+        {
+          "_id": "1f0d37c14dd112ec59b9df1c",
+          "status": "On the way",
+          "note": "En route via Main Boulevard.",
+          "updatedBy": "db3a88cf40a52031f2851d33",
+          "updatedByName": "Dr. Sana Tariq",
+          "role": "provider",
+          "timestamp": "2026-12-05T17:11:23.873Z"
+        },
+        {
+          "_id": "6e3d0804caa7b219b180d67a",
+          "status": "In Progress",
+          "note": "Session underway.",
+          "updatedBy": "db3a88cf40a52031f2851d33",
+          "updatedByName": "Dr. Sana Tariq",
+          "role": "provider",
+          "timestamp": "2026-12-05T18:11:23.873Z"
+        },
+        {
+          "_id": "5f4891fa21a84f03e036180c",
+          "status": "Completed",
+          "note": "Home exercise plan shared.",
+          "updatedBy": "db3a88cf40a52031f2851d33",
+          "updatedByName": "Dr. Sana Tariq",
+          "role": "provider",
+          "timestamp": "2026-12-05T19:11:23.873Z"
+        }
+      ],
+      "hasReview": true,
+      "createdAt": "2026-12-05T11:11:23.873Z",
+      "updatedAt": "2026-12-05T19:11:23.873Z"
+    },
+    {
+      "_id": "f870aaa80945ce70c7101fab",
+      "trackingNumber": "SH-2026-0003",
+      "customer": "58b212c3c5473986a2027cb0",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "providerProfile": "fb1a274fcfee5411ef50bdee",
+      "service": "ce158bc6af34faaab03fd40f",
+      "serviceTitle": "UPS, Inverter & Breaker Panel Diagnostics",
+      "category": "Home Services",
+      "amount": 1800,
+      "scheduledDate": "2026-12-07",
+      "timeSlot": "14:30 - 16:30",
+      "city": "Karachi",
+      "area": "DHA Phase 6",
+      "address": "House 24-B, Khayaban-e-Ittehad, DHA Phase 6",
+      "notes": "Main DB trips when microwave and UPS charge together.",
+      "status": "On the way",
+      "paymentStatus": "paid",
+      "statusHistory": [
+        {
+          "_id": "53cfb6b7ba0ef61c6f766556",
+          "status": "Requested",
+          "note": "Booking requested by customer.",
+          "updatedBy": "58b212c3c5473986a2027cb0",
+          "updatedByName": "Ayesha Khan",
+          "role": "customer",
+          "timestamp": "2026-12-06T13:11:23.873Z"
+        },
+        {
+          "_id": "47983e0d6824b907f5757667",
+          "status": "Accepted",
+          "note": "Accepted with clamp meter kit.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-06T15:11:23.873Z"
+        },
+        {
+          "_id": "08a701695ff5b90053c59c48",
+          "status": "On the way",
+          "note": "Heading to DHA Phase 6.",
+          "updatedBy": "bbdfde73e2078d47689c3fbb",
+          "updatedByName": "Usman Ali",
+          "role": "provider",
+          "timestamp": "2026-12-06T18:11:23.873Z"
+        }
+      ],
+      "hasReview": false,
+      "createdAt": "2026-12-06T13:11:23.873Z",
+      "updatedAt": "2026-12-06T18:11:23.873Z"
+    },
+    {
+      "_id": "198e07a3ce18e75a00573274",
+      "trackingNumber": "SH-2026-0004",
+      "customer": "58b212c3c5473986a2027cb0",
+      "provider": "cb127728ad09aecab97b7d24",
+      "providerProfile": "dbab76e01ebf0fdb38621592",
+      "service": "18ee0c60d26f2116ed51be85",
+      "serviceTitle": "O/A Level Mathematics & Physics Home Tutor",
+      "category": "Tutoring",
+      "amount": 2200,
+      "scheduledDate": "2026-12-08",
+      "timeSlot": "17:00 - 19:00",
+      "city": "Islamabad",
+      "area": "F-7 Markaz",
+      "address": "Street 14, F-7/2, Islamabad",
+      "notes": "Focus on Calculus integration past papers.",
+      "status": "Requested",
+      "paymentStatus": "unpaid",
+      "statusHistory": [
+        {
+          "_id": "1430d96a4623e23ae8fba8a4",
+          "status": "Requested",
+          "note": "New booking request submitted.",
+          "updatedBy": "58b212c3c5473986a2027cb0",
+          "updatedByName": "Ayesha Khan",
+          "role": "customer",
+          "timestamp": "2026-12-06T17:11:23.873Z"
+        }
+      ],
+      "hasReview": false,
+      "createdAt": "2026-12-06T17:11:23.873Z",
+      "updatedAt": "2026-12-06T17:11:23.873Z"
+    }
+  ],
+  "payments": [
+    {
+      "_id": "dc19ad921883fbe1ef40e120",
+      "booking": "6ff3ad9f2dca366534fa2098",
+      "customer": "58b212c3c5473986a2027cb0",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "trackingNumber": "SH-2026-0001",
+      "amount": 2500,
+      "idempotencyKey": "seed-idem-sh-2026-0001",
+      "transactionRef": "TXN-2026-9001",
+      "method": "sahulat_wallet",
+      "status": "completed",
+      "createdAt": "2026-12-03T16:11:23.873Z",
+      "updatedAt": "2026-12-03T16:11:23.873Z"
+    },
+    {
+      "_id": "ac4398cdbfa1b9d2786557c3",
+      "booking": "f792d832b3a812f48b03527e",
+      "customer": "32f2afaf97e52bed1cacade2",
+      "provider": "db3a88cf40a52031f2851d33",
+      "trackingNumber": "SH-2026-0002",
+      "amount": 3500,
+      "idempotencyKey": "seed-idem-sh-2026-0002",
+      "transactionRef": "TXN-2026-9002",
+      "method": "sahulat_wallet",
+      "status": "completed",
+      "createdAt": "2026-12-05T12:11:23.873Z",
+      "updatedAt": "2026-12-05T12:11:23.873Z"
+    },
+    {
+      "_id": "230a4053da846aae96e88dd9",
+      "booking": "f870aaa80945ce70c7101fab",
+      "customer": "58b212c3c5473986a2027cb0",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "trackingNumber": "SH-2026-0003",
+      "amount": 1800,
+      "idempotencyKey": "seed-idem-sh-2026-0003",
+      "transactionRef": "TXN-2026-9003",
+      "method": "sahulat_wallet",
+      "status": "completed",
+      "createdAt": "2026-12-06T14:11:23.873Z",
+      "updatedAt": "2026-12-06T14:11:23.873Z"
+    }
+  ],
+  "reviews": [
+    {
+      "_id": "481a9f03be2e58e69fa5da62",
+      "booking": "6ff3ad9f2dca366534fa2098",
+      "service": "01ae3f605281256a0a44689e",
+      "provider": "bbdfde73e2078d47689c3fbb",
+      "customer": "58b212c3c5473986a2027cb0",
+      "rating": 5,
+      "comment": "Punctual arrival, thorough coil wash, and clean pressure gauge check.",
+      "createdAt": "2026-12-03T23:11:23.873Z",
+      "updatedAt": "2026-12-03T23:11:23.873Z"
+    },
+    {
+      "_id": "dc4d4dc1f528ba14856c9c40",
+      "booking": "f792d832b3a812f48b03527e",
+      "service": "3610a977c314f61de275ccf5",
+      "provider": "db3a88cf40a52031f2851d33",
+      "customer": "32f2afaf97e52bed1cacade2",
+      "rating": 5,
+      "comment": "Dr. Sana explained every recovery exercise patiently. Highly recommended.",
+      "createdAt": "2026-12-05T21:11:23.873Z",
+      "updatedAt": "2026-12-05T21:11:23.873Z"
+    }
+  ],
+  "notifications": [
+    {
+      "_id": "df1bf02f4f1ada356bfab2fd",
+      "user": "58b212c3c5473986a2027cb0",
+      "title": "Specialist On the way",
+      "message": "Usman Ali is on the way for SH-2026-0003 (UPS & Breaker Panel Diagnostics).",
+      "type": "booking",
+      "bookingId": "f870aaa80945ce70c7101fab",
+      "isRead": false,
+      "createdAt": "2026-12-06T18:11:23.873Z",
+      "updatedAt": "2026-12-06T18:11:23.873Z"
+    },
+    {
+      "_id": "b1073a328ddd01b677232d87",
+      "user": "58b212c3c5473986a2027cb0",
+      "title": "Wallet Payment Confirmed",
+      "message": "Paid PKR 1,800 via Sahulat Wallet for SH-2026-0003 (TXN-2026-9003).",
+      "type": "payment",
+      "bookingId": "f870aaa80945ce70c7101fab",
+      "isRead": true,
+      "createdAt": "2026-12-06T14:11:23.873Z",
+      "updatedAt": "2026-12-06T15:11:23.873Z"
+    },
+    {
+      "_id": "3e77c58bad6efaed18e54cc0",
+      "user": "bbdfde73e2078d47689c3fbb",
+      "title": "New Payment Credited",
+      "message": "PKR 1,800 credited to your Sahulat Wallet for SH-2026-0003.",
+      "type": "payment",
+      "bookingId": "f870aaa80945ce70c7101fab",
+      "isRead": false,
+      "createdAt": "2026-12-06T14:11:23.873Z",
+      "updatedAt": "2026-12-06T14:11:23.873Z"
+    },
+    {
+      "_id": "c57c9efc88d933b4a72ec968",
+      "user": "cb127728ad09aecab97b7d24",
+      "title": "New Booking Request SH-2026-0004",
+      "message": "Ayesha Khan requested O/A Level Mathematics & Physics Home Tutor in F-7 Markaz.",
+      "type": "booking",
+      "bookingId": "198e07a3ce18e75a00573274",
+      "isRead": false,
+      "createdAt": "2026-12-06T17:11:23.873Z",
+      "updatedAt": "2026-12-06T17:11:23.873Z"
+    }
+  ],
+  "bookingCounter": 4
+}

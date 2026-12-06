@@ -1,0 +1,23 @@
+{
+  "name": "sahulat-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sahulat Everyday Services Platform — Express, JWT, RBAC, Multer, MongoDB/Mongoose, and Polling API",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.2",
+    "multer": "^2.5.0"
+  }
+}
